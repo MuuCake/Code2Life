@@ -4,23 +4,23 @@
 
 # Code2Life
 
-Write. Run. Dissolve. Revive. — Turn anime images, GIFs, and videos into living executable Python code on a GPU Code Canvas.
+**Write. Run. Dissolve. Revive.** — Where executable Python code becomes living anime art.
 
 <p>
   <img src="https://img.shields.io/badge/Windows-10%20%2F%2011-0078D6?style=flat-square&logo=windows&logoColor=white" height="20" alt="Windows"/>
+  <img src="https://img.shields.io/badge/Offline%20AI-ISNet%20ONNX-8A2BE2?style=flat-square" height="20" alt="Offline AI"/>
   <img src="https://komarev.com/ghpvc/?username=MuuCake-Code2Life&label=Views&color=f5ca6b&style=flat-square" height="20" alt="Views"/>
   <img src="https://img.shields.io/badge/License-All%20Rights%20Reserved-555555?style=flat-square" height="20" alt="License"/>
 </p>
 
+### [Download for Windows](https://github.com/MuuCake/Code2Life/releases/latest)
+<sub>Unzip & run · Offline AI cutout · Auto themes & animation</sub>
+
+<br/>
+
 **Live Code Canvas in Action**
 
 <img src="assets/01_write_run_colorize.gif" width="440" alt="Code2Life writing and colorizing"/>
-
-<br/><br/>
-
-### [⬇ Click Here to Download (Windows x64)](https://github.com/MuuCake/Code2Life/releases/latest)
-
-*Download the latest `.zip`, extract it, and run the `.exe` inside — portable, zero setup, built-in local AI background removal.*
 
 </div>
 
