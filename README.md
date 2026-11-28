@@ -18,12 +18,33 @@
 
 <br/>
 
+<sub>Watch 60fps <i>Bad Apple!!</i> Showcase</sub>
+
+<p>
+  <a href="https://www.instagram.com/reel/DgSSqURi2XM/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/instagram_white.svg">
+      <source media="(prefers-color-scheme: light)" srcset="assets/instagram.svg">
+      <img alt="Watch on Instagram Reels" src="assets/instagram.svg" height="24">
+    </picture>
+  </a>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://youtube.com/shorts/mXVGpScLtjw">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/youtube_white.svg">
+      <source media="(prefers-color-scheme: light)" srcset="assets/youtube.svg">
+      <img alt="Watch on YouTube Shorts" src="assets/youtube.svg" height="24">
+    </picture>
+  </a>
+</p>
+
+<br/>
+
 **Live Code Canvas in Action**
 
 <img src="assets/01_write_run_colorize.gif" width="440" alt="Code2Life writing and colorizing"/>
 
 </div>
-
 ---
 
 ## Features
