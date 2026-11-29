@@ -21,14 +21,6 @@
 <sub>Watch 60fps <i>Bad Apple!!</i> Showcase</sub>
 
 <p>
-  <a href="https://www.instagram.com/reel/DgSSqURi2XM/">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/instagram_white.svg">
-      <source media="(prefers-color-scheme: light)" srcset="assets/instagram.svg">
-      <img alt="Watch on Instagram Reels" src="assets/instagram.svg" height="24">
-    </picture>
-  </a>
-  &nbsp;&nbsp;&nbsp;&nbsp;
   <a href="https://youtube.com/shorts/mXVGpScLtjw">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/youtube_white.svg">
