@@ -15,7 +15,7 @@
 
 ### [Download for Windows](https://github.com/MuuCake/Code2Life/releases/latest)
 <sub>v1.1.0 · Unzip & run · Vertical Code Waterfall · Smart Frame Interpolation (Auto up to 360Hz) · Offline AI Cutout</sub><br/>
-<sub>Unsigned indie build: if Windows SmartScreen appears, click <b>More info → Run anyway</b></sub>
+<sub>Unsigned indie build: click <b>More info → Run anyway</b> on SmartScreen; if blocked on Win11, disable <b>Smart App Control</b> in Windows Security</sub>
 
 <br/>
 
