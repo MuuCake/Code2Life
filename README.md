@@ -14,7 +14,8 @@
 </p>
 
 ### [Download for Windows](https://github.com/MuuCake/Code2Life/releases/latest)
-<sub>Unzip & run · Offline AI cutout · Auto themes & animation</sub>
+<sub>v1.1.0 · Unzip & run · Vertical Code Waterfall · Smart Frame Interpolation (Auto up to 360Hz) · Offline AI Cutout</sub><br/>
+<sub>Unsigned indie build: if Windows SmartScreen appears, click <b>More info → Run anyway</b></sub>
 
 <br/>
 
